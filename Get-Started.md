@@ -11,7 +11,7 @@ Arete uses [ECS](https://create.editorx.com/html/editor/web/renderer/render/docu
 fn init_world() {}
 ```
 
-With our Rust tooling, systems are simple free functions with either the ::#[system]:: attribute or the **#[system_once]** attribute, which will run each frame or just once at startup, accordingly.
+With our Rust tooling, systems are simple free functions with either the **#[system]** attribute or the **#[system_once]** attribute, which will run each frame or just once at startup, accordingly.
 
 In order to spawn entities, we need access to the Engine resource. Arete works with a form of dependency injection: simply specify the components or resources you need access to as parameters, and Arete will do the rest.
 
